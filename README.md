@@ -39,13 +39,52 @@ Sephiroth lit. Pyra/Mythra, not in Elite, shows wins.*
 - **Small:** 124 KiB of game memory once loaded (code and data), no heap
   use.
 
-## Install
+## Current release
 
-Tested on: Super Smash Bros. Ultimate 13.0.5 · Switch firmware 23.5.0 · Atmosphère 1.12.2
+gsp-visualizer v0.3.0 · 2026-11-18. For Quickplay players tracking the Elite Smash threshold.
 
-Copy `libgsp_visualizer.nro` to
-`sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/`. On any
-version other than 13.0.5 it installs nothing.
+### What you need
+
+| Thing | Upstream | Our fork | What the fork changes |
+| --- | --- | --- | --- |
+| Switch firmware | [23.5.0](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22525) | — | — |
+| Atmosphère | [1.12.2](https://github.com/Atmosphere-NX/Atmosphere/releases/latest) | [Patched Atmosphère](https://git.syntaxbyexample.com/intpa/atmosphere-ro-cleanup-p1) | Releases resources when a plugin fails to load. |
+| Super Smash Bros. Ultimate | 13.0.5 | — | — |
+| Skyline | [latest](https://github.com/skyline-dev/skyline/releases/latest) | [Patched Skyline](https://git.syntaxbyexample.com/intpa/skyline) | Protects the log queue when multiple threads write to it. |
+
+### Install
+
+1. Fully close Smash. Open [the v0.3.0 downloads](https://git.syntaxbyexample.com/intpa/gsp-visualizer/releases/tag/v0.3.0).
+2. Copy `libgsp_visualizer.nro` to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libgsp_visualizer.nro`, replacing the previous file.
+3. Start Smash.
+
+Keep `manifest.json` and `SHA256SUMS.txt` on your computer for file verification.
+
+**Update** Close Smash and replace the existing NRO at the same path.
+
+**Uninstall** Close Smash, delete `libgsp_visualizer.nro` from the plugins folder and restart Smash.
+
+### What changed
+
+| Feature | Change |
+| --- | --- |
+| [Elite threshold](https://git.syntaxbyexample.com/intpa/gsp-visualizer/src/tag/v0.3.0/docs/ELITE-ESTIMATE.md) | Shows the current threshold beneath the hovered fighter’s GSP. |
+| [Wins and losses](https://git.syntaxbyexample.com/intpa/gsp-visualizer/src/tag/v0.3.0/docs/ELITE-ESTIMATE.md) | Estimates consecutive wins to enter Elite or losses to leave it. |
+| [Other menu plugins](https://git.syntaxbyexample.com/intpa/gsp-visualizer/src/tag/v0.3.0/docs/CSS-LABEL.md) | Keeps the label visible alongside another plugin using the same menu hook. |
+
+### Tested on
+
+| Feature | Hardware | Eden |
+| --- | --- | --- |
+| Elite threshold | no | yes |
+| Wins and losses | no | yes |
+| Other menu plugins | no | yes |
+
+“No” means the release records do not confirm that feature on that platform.
+
+### Known limits
+
+The estimate assumes opponents at your rating. Eden coverage used English and a simulated server. [Details](https://git.syntaxbyexample.com/intpa/gsp-visualizer/src/tag/v0.3.0/docs/ELITE-ESTIMATE.md).
 
 ## Build
 
