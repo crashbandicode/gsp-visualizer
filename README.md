@@ -8,7 +8,7 @@ A Skyline plugin for Super Smash Bros. Ultimate 13.0.5. On the Quickplay
 character select it adds a line under the hovered fighter's GSP: the GSP
 Elite Smash takes, and how many wins in a row get you there.
 
-![Hovering fighters on the Quickplay character select](docs/media/hover.gif)
+<video src="https://git.syntaxbyexample.com/intpa/gsp-visualizer/media/blob/f6a9790f64c38942943ea53ea59fd3fae351c57d" aria-label="Hovering fighters on the Quickplay character select" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/hover.mp4)
 
 *Eden, 2026-10-30, run e04, 0.1.0 release build (`80af4f63…`): unplayed
 fighters (rating 1500), Preferred Rules Time 3:00, the server's threshold 1642
@@ -17,7 +17,7 @@ fighters (rating 1500), Preferred Rules Time 3:00, the server's threshold 1642
 A fighter already in Elite Smash shows the losses in a row that would take
 it out instead:
 
-![The label for a fighter in Elite Smash](docs/media/in-elite.gif)
+<video src="https://git.syntaxbyexample.com/intpa/gsp-visualizer/media/blob/448a79577f1fd11b77911c1ce4f19a2f3576d025" aria-label="The label for a fighter in Elite Smash" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/in-elite.mp4)
 
 *Eden, 2026-10-30, run e08, 0.1.0 release build (`80af4f63…`): Sephiroth at
 rating 1700 (a real Quickplay match created its record, then Eden's rating
@@ -27,7 +27,7 @@ Sephiroth lit. Pyra/Mythra, not in Elite, shows wins.*
 - **Threshold:** read from the server's Elite Smash setting on every hover
   and turned into GSP by the game's own converter, so it follows the server
   as the threshold and the player count change. Nothing is hard-coded. Eden
-  replays one recorded server reply, hence the fixed 1642 in the GIFs.
+  replays one recorded server reply, hence the fixed 1642 in the clips.
 - **Estimate:** the game's own rating update, run on the fighter's record
   against opponents at your rating. It follows your Preferred Rules time
   limit: with the recorded server settings a 2:00 match moves the rating 0.9
