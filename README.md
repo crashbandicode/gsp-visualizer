@@ -17,12 +17,10 @@ fighters (rating 1500), Preferred Rules Time 3:00, the server's threshold 1642
 A fighter already in Elite Smash shows the losses in a row that would take
 it out instead:
 
-<video src="https://git.syntaxbyexample.com/intpa/gsp-visualizer/media/blob/448a79577f1fd11b77911c1ce4f19a2f3576d025" aria-label="The label for a fighter in Elite Smash" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/in-elite.mp4)
+<video src="https://git.syntaxbyexample.com/intpa/gsp-visualizer/media/blob/c0617f7b744c6567fdd8859f8262af32ad8b85f2" aria-label="The label for a fighter in Elite Smash" autoplay muted loop playsinline controls></video> [Open the clip](docs/media/in-elite.mp4)
 
-*Eden, 2026-10-30, run e08, 0.1.0 release build (`80af4f63…`): Sephiroth at
-rating 1700 (a real Quickplay match created its record, then Eden's rating
-server was seeded). The game itself switches to Elite Smash: gold header, only
-Sephiroth lit. Pyra/Mythra, not in Elite, shows wins.*
+*Eden, 2026-11-29, 0.3.0 release build (`879ef69b…`): Sephiroth is in
+Elite Smash and shows two losses. Pyra/Mythra, not in Elite, shows two wins.*
 
 - **Threshold:** read from the server's Elite Smash setting on every hover
   and turned into GSP by the game's own converter, so it follows the server
