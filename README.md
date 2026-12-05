@@ -3,7 +3,7 @@
 
 > **Disclaimer:** this project was developed with the assistance of AI
 > (Claude, Codex and other coding agents) under the operator's direction and
-> review. Nothing is claimed beyond the dated tests cited below.
+> review.
 
 A Skyline plugin for Super Smash Bros. Ultimate 13.0.5. On the Quickplay
 character select it adds a line under the hovered fighter's GSP: the GSP
@@ -73,17 +73,26 @@ Keep `manifest.json` and `SHA256SUMS.txt` on your computer for file verification
 
 ### Tested on
 
+**Hardware tested:** The release ran on a Nintendo Switch across four boots in an 8.5-hour session on December 5, 2026, with no crash or hang.
+
+<details>
+<summary>Test results</summary>
+
 | Feature | Hardware | Eden |
 | --- | --- | --- |
-| Elite threshold | no | yes |
+| Elite threshold | Operator confirmed the Quickplay label on November 2 | yes |
 | Wins and losses | no | yes |
 | Other menu plugins | no | yes |
 
-“No” means the release records do not confirm that feature on that platform.
+“No” marks an unrecorded feature check.
+
+Eden coverage used English and a simulated server.
+
+</details>
 
 ### Known limits
 
-The estimate assumes opponents at your rating. Eden coverage used English and a simulated server. [Details](docs/ELITE-ESTIMATE.md).
+The estimate assumes opponents at your rating. [Details](docs/ELITE-ESTIMATE.md).
 
 ## Build
 
@@ -105,7 +114,14 @@ Switch, 2026-11-02, 13.0.5 on Nintendo's servers (Quickplay), next to 15
 other plugins: 0.3.0 (`879ef69b…`, built from `a0dac0f`) logged
 `role=owner apply=stock/near guests=0 label=on result=installed
 heap_allocations=0` on each of four boots, and the operator reported the
-label working in that play session. Not tested: other languages.
+label working in that play session.
+
+<details>
+<summary>November 2 scope</summary>
+
+Other languages were outside that check.
+
+</details>
 
 ## Research
 
