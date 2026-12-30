@@ -46,6 +46,8 @@ shows wins.*
 
 ## Install
 
+**v0.3.1** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.3.0, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/gsp-visualizer/releases/tag/v0.3.1)
+
 Copy `libgsp_visualizer.nro` to
 `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/`. On any
 version other than 13.0.5 it installs nothing.
