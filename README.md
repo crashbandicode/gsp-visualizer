@@ -40,6 +40,8 @@ Elite Smash and shows two losses. Pyra/Mythra, not in Elite, shows two wins.*
 
 ## Current release
 
+**v0.3.1** (2026-12-29) is the current release. Maintenance release: rebuilt with a repaired Switch toolchain. It fixes a memory error that could cause crashes; nothing else changed. It behaves as v0.3.0, described below. Tested in Eden, not yet on a Switch. [Download](https://git.syntaxbyexample.com/intpa/gsp-visualizer/releases/tag/v0.3.1)
+
 gsp-visualizer v0.3.0 · 2026-11-18. For Quickplay players tracking the Elite Smash threshold.
 
 ### What you need
@@ -53,7 +55,7 @@ gsp-visualizer v0.3.0 · 2026-11-18. For Quickplay players tracking the Elite Sm
 
 ### Install
 
-1. Fully close Smash. Open [the v0.3.0 downloads](https://git.syntaxbyexample.com/intpa/gsp-visualizer/releases/tag/v0.3.0).
+1. Fully close Smash. Open [the v0.3.1 downloads](https://git.syntaxbyexample.com/intpa/gsp-visualizer/releases/tag/v0.3.1).
 2. Copy `libgsp_visualizer.nro` to `sd:/atmosphere/contents/01006A800016E000/romfs/skyline/plugins/libgsp_visualizer.nro`, replacing the previous file.
 3. Start Smash.
 
